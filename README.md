@@ -16,7 +16,7 @@ Os estudos de caso aprofundam arquitetura, decisões técnicas, contribuição e
 
 #### 01 / Micromouse
 
-<a href="https://joaovitorjusto.vercel.app/estudos/micromouse.html"><img align="right" width="340" src="assets/living/micromouse.svg" alt="Labirinto e fluxo de telemetria ilustrativos"></a>
+<a href="https://joaovitorjusto.vercel.app/estudos/micromouse.html"><img align="right" width="370" src="assets/scenes/micromouse.svg" alt="Labirinto e fluxo de telemetria ilustrativos"></a>
 
 Interface e integração da telemetria de um robô móvel, em equipe.
 
@@ -35,7 +35,7 @@ Minha atuação: interface de telemetria, backend e integração com firmware.
 
 #### 02 / CCA Flow
 
-<a href="https://joaovitorjusto.vercel.app/estudos/cca-flow.html"><img align="left" width="295" src="assets/living/cca-flow.svg" alt="Isolamento entre organizações e fluxo de processos"></a>
+<a href="https://joaovitorjusto.vercel.app/estudos/cca-flow.html"><img align="left" width="345" src="assets/scenes/cca-flow.svg" alt="Isolamento entre organizações e fluxo de processos"></a>
 
 Domínio habitacional, serviços transacionais e isolamento multi-tenant; automação documental planejada.
 
@@ -54,7 +54,7 @@ Base BottleCRM; domínio habitacional e isolamento por organização. IA documen
 
 #### 03 / Oficina Chat
 
-<a href="https://joaovitorjusto.vercel.app/estudos/oficina-chat.html"><img align="right" width="295" src="assets/living/oficina-chat.svg" alt="Mensagens em fluxo de triagem contextual"></a>
+<a href="https://joaovitorjusto.vercel.app/estudos/oficina-chat.html"><img align="right" width="355" src="assets/scenes/oficina-chat.svg" alt="Mensagens em fluxo de triagem contextual"></a>
 
 Triagem contextual, registro de solicitações e encaminhamento humano.
 
@@ -75,7 +75,7 @@ Modelagem de atendimento, interpretação contextual e integração Trello. Agen
 
 #### 04 / GoStudy
 
-<a href="https://joaovitorjusto.vercel.app/estudos/gostudy.html"><img align="left" width="265" src="assets/living/gostudy.svg" alt="Preferências de acessibilidade aplicadas à interface"></a>
+<a href="https://joaovitorjusto.vercel.app/estudos/gostudy.html"><img align="left" width="330" src="assets/scenes/gostudy.svg" alt="Preferências de acessibilidade aplicadas à interface"></a>
 
 Preferências de acessibilidade, fóruns e integração com API, em equipe.
 
@@ -94,7 +94,7 @@ Minha atuação: acessibilidade, fóruns, integração frontend/backend.
 
 #### 05 / Naju Arte
 
-<a href="https://joaovitorjusto.vercel.app/estudos/naju-arte.html"><img align="right" width="290" src="assets/living/naju-arte.svg" alt="Fluxo de catálogo, pedido e pagamento"></a>
+<a href="https://joaovitorjusto.vercel.app/estudos/naju-arte.html"><img align="right" width="350" src="assets/scenes/naju-arte.svg" alt="Fluxo de catálogo, pedido e pagamento"></a>
 
 Loja, administração, pagamentos, logística e infraestrutura.
 
@@ -113,7 +113,7 @@ Next.js · Django · PostgreSQL.
 
 #### 06 / VidaXP
 
-<a href="https://joaovitorjusto.vercel.app/estudos/vidaxp.html"><img align="left" width="260" src="assets/living/vidaxp.svg" alt="Série temporal de atividades com dados ilustrativos"></a>
+<a href="https://joaovitorjusto.vercel.app/estudos/vidaxp.html"><img align="left" width="320" src="assets/scenes/vidaxp.svg" alt="Série temporal de atividades com dados ilustrativos"></a>
 
 Organização acadêmica, orientação a objetos e gráficos de atividades.
 
@@ -134,7 +134,7 @@ Abstração de atividades, tarefas e hábitos, persistência SQLite e visualiza�
 
 #### 07 / NEXO
 
-<a href="https://joaovitorjusto.vercel.app/estudos/nexo.html"><img align="right" width="350" src="assets/living/nexo.svg" alt="Núcleo de voz e sinal sonoro conceituais"></a>
+<a href="https://joaovitorjusto.vercel.app/estudos/nexo.html"><img align="right" width="380" src="assets/scenes/nexo.svg" alt="Núcleo de voz e sinal sonoro conceituais"></a>
 
 Assistente com streaming de texto, síntese de voz e núcleo visual.
 
