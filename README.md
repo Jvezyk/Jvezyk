@@ -69,11 +69,13 @@ Git · GitHub · Testes · Documentação
 ---
 
 <p align="center">
-  <a href="https://joaovitorjusto.vercel.app"><img width="232" src="assets/editorial/buttons/portfolio-compact.svg" alt="Portfólio"></a>
+  <a href="https://joaovitorjusto.vercel.app"><img width="188" src="assets/editorial/buttons/portfolio-compact.svg" alt="Portfólio"></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/joaovitorjusto/"><img width="232" src="assets/editorial/buttons/linkedin-compact.svg" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/joaovitorjusto/"><img width="188" src="assets/editorial/buttons/linkedin-compact.svg" alt="LinkedIn"></a>
   &nbsp;
-  <a href="https://github.com/Jvezyk?tab=repositories"><img width="232" src="assets/editorial/buttons/repositorios-compact.svg" alt="Repositórios"></a>
+  <a href="https://github.com/Jvezyk?tab=repositories"><img width="188" src="assets/editorial/buttons/repositorios-compact.svg" alt="Repositórios"></a>
+  &nbsp;
+  <a href="mailto:joaovitorjusto3@gmail.com"><img width="188" src="assets/editorial/buttons/email-compact.svg" alt="E-mail"></a>
 </p>
 
 <sub>Projetos colaborativos têm autoria compartilhada. Os estudos de caso distinguem minha contribuição, funcionalidades existentes e propostas futuras.</sub>
