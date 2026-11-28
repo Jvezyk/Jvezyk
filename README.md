@@ -1,32 +1,22 @@
-<!-- JV/ Engineering Archive — local art, no remote banner services -->
+<!-- JV/ Engineering Archive — transparent ASCII atmosphere, local animated SVG -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/identity-dark.svg">
-  <img width="100%" src="assets/identity-light.svg" alt="JV/ — João Vitor · Do desenho ao código · Engenharia de Software, UnB">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ascii-rain-dark.svg">
+  <img width="100%" src="assets/ascii-rain-light.svg" alt="João Vitor">
 </picture>
 
 **[Portfólio interativo](https://joaovitorjusto.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/joaovitorjusto/) · [Repositórios](https://github.com/Jvezyk?tab=repositories)
 
-## Do desenho ao código
-
 Estudo Engenharia de Software na UnB, depois de uma formação técnica em Design de Móveis. Trabalho com aplicações web, APIs, integração de sistemas e automação com IA. Meu interesse é conectar a concepção de uma solução à sua implementação, com atenção à estrutura, aos testes e à experiência de uso.
 
-## Atlas de projetos
+## Projetos
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/atlas-dark.svg">
-  <img width="100%" src="assets/atlas-light.svg" alt="Mapa conceitual dos sete projetos: Micromouse, CCA Flow, Oficina Chat, GoStudy, Naju Arte, VidaXP e NEXO">
-</picture>
+Os estudos de caso aprofundam arquitetura, decisões técnicas, contribuição e demonstrações conceituais. As ilustrações abaixo são representações dos sistemas, não capturas nem dados ao vivo.
 
-Os estudos de caso do portfólio aprofundam arquitetura, decisões técnicas, contribuição e demonstrações conceituais.
+### Sistemas, automação e infraestrutura
 
-### 01 / Micromouse
+#### 01 / Micromouse
 
-<a href="https://joaovitorjusto.vercel.app/estudos/micromouse.html">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/micromouse-dark.svg">
-  <img width="100%" src="assets/projects/micromouse-light.svg" alt="Micromouse — Robótica / telemetria">
-</picture>
-</a>
+<a href="https://joaovitorjusto.vercel.app/estudos/micromouse.html"><img align="right" width="340" src="assets/living/micromouse.svg" alt="Labirinto e fluxo de telemetria ilustrativos"></a>
 
 Interface e integração da telemetria de um robô móvel, em equipe.
 
@@ -41,14 +31,11 @@ Minha atuação: interface de telemetria, backend e integração com firmware.
 
 </details>
 
-### 02 / CCA Flow
+<br clear="all">
 
-<a href="https://joaovitorjusto.vercel.app/estudos/cca-flow.html">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/cca-flow-dark.svg">
-  <img width="100%" src="assets/projects/cca-flow-light.svg" alt="CCA Flow — Arquitetura / SaaS">
-</picture>
-</a>
+#### 02 / CCA Flow
+
+<a href="https://joaovitorjusto.vercel.app/estudos/cca-flow.html"><img align="left" width="295" src="assets/living/cca-flow.svg" alt="Isolamento entre organizações e fluxo de processos"></a>
 
 Domínio habitacional, serviços transacionais e isolamento multi-tenant; automação documental planejada.
 
@@ -63,14 +50,11 @@ Base BottleCRM; domínio habitacional e isolamento por organização. IA documen
 
 </details>
 
-### 03 / Oficina Chat
+<br clear="all">
 
-<a href="https://joaovitorjusto.vercel.app/estudos/oficina-chat.html">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/oficina-chat-dark.svg">
-  <img width="100%" src="assets/projects/oficina-chat-light.svg" alt="Oficina Chat — Automação / IA">
-</picture>
-</a>
+#### 03 / Oficina Chat
+
+<a href="https://joaovitorjusto.vercel.app/estudos/oficina-chat.html"><img align="right" width="295" src="assets/living/oficina-chat.svg" alt="Mensagens em fluxo de triagem contextual"></a>
 
 Triagem contextual, registro de solicitações e encaminhamento humano.
 
@@ -85,14 +69,13 @@ Modelagem de atendimento, interpretação contextual e integração Trello. Agen
 
 </details>
 
-### 04 / GoStudy
+<br clear="all">
 
-<a href="https://joaovitorjusto.vercel.app/estudos/gostudy.html">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/gostudy-dark.svg">
-  <img width="100%" src="assets/projects/gostudy-light.svg" alt="GoStudy — Educação / acessibilidade">
-</picture>
-</a>
+### Aplicações e experiências digitais
+
+#### 04 / GoStudy
+
+<a href="https://joaovitorjusto.vercel.app/estudos/gostudy.html"><img align="left" width="265" src="assets/living/gostudy.svg" alt="Preferências de acessibilidade aplicadas à interface"></a>
 
 Preferências de acessibilidade, fóruns e integração com API, em equipe.
 
@@ -107,14 +90,11 @@ Minha atuação: acessibilidade, fóruns, integração frontend/backend.
 
 </details>
 
-### 05 / Naju Arte
+<br clear="all">
 
-<a href="https://joaovitorjusto.vercel.app/estudos/naju-arte.html">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/naju-arte-dark.svg">
-  <img width="100%" src="assets/projects/naju-arte-light.svg" alt="Naju Arte — Comércio / Full-stack">
-</picture>
-</a>
+#### 05 / Naju Arte
+
+<a href="https://joaovitorjusto.vercel.app/estudos/naju-arte.html"><img align="right" width="290" src="assets/living/naju-arte.svg" alt="Fluxo de catálogo, pedido e pagamento"></a>
 
 Loja, administração, pagamentos, logística e infraestrutura.
 
@@ -129,14 +109,11 @@ Next.js · Django · PostgreSQL.
 
 </details>
 
-### 06 / VidaXP
+<br clear="all">
 
-<a href="https://joaovitorjusto.vercel.app/estudos/vidaxp.html">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/vidaxp-dark.svg">
-  <img width="100%" src="assets/projects/vidaxp-light.svg" alt="VidaXP — Modelagem / dados">
-</picture>
-</a>
+#### 06 / VidaXP
+
+<a href="https://joaovitorjusto.vercel.app/estudos/vidaxp.html"><img align="left" width="260" src="assets/living/vidaxp.svg" alt="Série temporal de atividades com dados ilustrativos"></a>
 
 Organização acadêmica, orientação a objetos e gráficos de atividades.
 
@@ -151,14 +128,13 @@ Abstração de atividades, tarefas e hábitos, persistência SQLite e visualiza�
 
 </details>
 
-### 07 / NEXO
+<br clear="all">
 
-<a href="https://joaovitorjusto.vercel.app/estudos/nexo.html">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/nexo-dark.svg">
-  <img width="100%" src="assets/projects/nexo-light.svg" alt="NEXO — IA / interface de voz">
-</picture>
-</a>
+### Interfaces experimentais
+
+#### 07 / NEXO
+
+<a href="https://joaovitorjusto.vercel.app/estudos/nexo.html"><img align="right" width="350" src="assets/living/nexo.svg" alt="Núcleo de voz e sinal sonoro conceituais"></a>
 
 Assistente com streaming de texto, síntese de voz e núcleo visual.
 
@@ -173,32 +149,7 @@ Streaming NDJSON, síntese Piper e gerenciamento de estados.
 
 </details>
 
-## Engineering log
-
-Registro dos commits públicos recentes nos projetos selecionados. Não inclui código, histórico ou dados dos repositórios privados.
-
-<!-- ENGINEERING_LOG:START -->
-<sub>Última coleta: 2026-11-28 UTC · commits públicos de autoria identificada, sem merges.</sub>
-
-- **Oficina Chat** · docs: documenta proposta, fluxo e limites do Oficina Chat · [834d2e3](https://github.com/Jvezyk/oficina_chat/commit/834d2e3ff3b1fed257deb46dde8cbc7e8e5c1581) · 2026-11-11
-- **NEXO** · fix: correções · [6dea921](https://github.com/Jvezyk/N.E.X.O/commit/6dea9219500e8b4e7d48d63e5e8e688e8a4f3521) · 2026-11-10
-- **NEXO** · fix :correçao do gitgnore · [856ef3a](https://github.com/Jvezyk/N.E.X.O/commit/856ef3ac20353cb2257059eccc6cef5b3aaf91cd) · 2026-11-07
-- **NEXO** · fix: ajuste na velocidade da orbita · [ce86dbb](https://github.com/Jvezyk/N.E.X.O/commit/ce86dbbdc4720434feca2b1d8282667f70a947c1) · 2026-11-07
-- **NEXO** · criaçao do NEXO · [7e5dbaa](https://github.com/Jvezyk/N.E.X.O/commit/7e5dbaae5bb02c1276ac745d6aafdc80bcd88b43) · 2026-11-07
-- **Micromouse** · feat: garante atualização contínua da telemetria · [6d7e17d](https://github.com/fcte-pi1/2026.2_PI1_Grupo2_Diogo/commit/6d7e17d5cf5c33934094f9ca4e37ca17e5617328) · 2026-10-14
-<!-- ENGINEERING_LOG:END -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img width="100%" src="assets/activity-light.svg" alt="Atividade observada em cinco repositórios públicos nas últimas doze janelas de sete dias; consulte a descrição da metodologia">
-</picture>
-
-<details>
-<summary>Como os dados são gerados</summary>
-
-Coleta da API REST do GitHub, limitada a até 100 commits por repositório no ramo padrão, com autor associado à conta Jvezyk e sem commits de merge. A visualização resume 84 dias, em 12 janelas de sete dias. Não é o gráfico oficial de contribuições e não representa todo o trabalho realizado. O último snapshot permanece disponível se o workflow falhar. [Método e manutenção](docs/ARCHIVE.md).
-
-</details>
+<br clear="all">
 
 ## Ferramentas e abordagem
 
