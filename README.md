@@ -6,160 +6,70 @@
 
 **[Portfólio](https://joaovitorjusto.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/joaovitorjusto/) · [Repositórios](https://github.com/Jvezyk?tab=repositories)
 
-Estudo Engenharia de Software na UnB, depois de uma formação técnica em Design de Móveis. Trabalho com aplicações web, APIs, integração de sistemas e automação com IA. Meu interesse é conectar a concepção de uma solução à sua implementação, com atenção à estrutura, aos testes e à experiência de uso.
+<img align="right" width="340" src="assets/editorial/mobius.svg" alt="Escultura geométrica animada de uma fita contínua de Möbius">
+
+### Engenharia de Software
+
+Estudante da Universidade de Brasília (UnB), com formação técnica em Design de Móveis pelo IFB.
+
+Desenvolvo aplicações web, APIs, integrações e automações com inteligência artificial. Tenho interesse pela arquitetura dos sistemas, pela qualidade do código e pelo design das interfaces.
+
+No portfólio, apresento os projetos com mais detalhes sobre a implementação e minha contribuição.
+
+<br clear="all">
 
 ## Projetos
 
-Os estudos de caso aprofundam arquitetura, decisões técnicas, contribuição e demonstrações conceituais. As ilustrações abaixo são representações dos sistemas, não capturas nem dados ao vivo.
+### Sistemas e automação
 
-### Sistemas, automação e infraestrutura
+**<sup>01</sup> · [Micromouse](https://joaovitorjusto.vercel.app/estudos/micromouse.html)**  
+Robô autônomo desenvolvido em equipe. Trabalhei na interface de telemetria, no backend e na integração com o firmware.  
+*ESP32 · FastAPI · PostgreSQL · React* — [Repositório da equipe](https://github.com/fcte-pi1/2026.2_PI1_Grupo2_Diogo)
 
-#### 01 / Micromouse
+**<sup>02</sup> · [CCA Flow](https://joaovitorjusto.vercel.app/estudos/cca-flow.html)**  
+CRM para correspondentes bancários, baseado no BottleCRM, com processos de financiamento habitacional, serviços transacionais e isolamento por organização (RLS). Automação documental por IA planejada.  
+*Django · PostgreSQL · SvelteKit · Docker* — [Resumo técnico](portfolio/cca-flow.md) · Código privado
 
-<a href="https://joaovitorjusto.vercel.app/estudos/micromouse.html"><img align="right" width="370" src="assets/scenes/micromouse.svg" alt="Labirinto e fluxo de telemetria ilustrativos"></a>
-
-Interface e integração da telemetria de um robô móvel, em equipe.
-
-**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/micromouse.html)** · [Repositório da equipe](https://github.com/fcte-pi1/2026.2_PI1_Grupo2_Diogo)
-
-<details>
-<summary>Engenharia / tecnologias</summary>
-
-ESP32 · FastAPI · PostgreSQL · React.
-
-Minha atuação: interface de telemetria, backend e integração com firmware.
-
-</details>
-
-<br clear="all">
-
-#### 02 / CCA Flow
-
-<a href="https://joaovitorjusto.vercel.app/estudos/cca-flow.html"><img align="left" width="345" src="assets/scenes/cca-flow.svg" alt="Isolamento entre organizações e fluxo de processos"></a>
-
-Domínio habitacional, serviços transacionais e isolamento multi-tenant; automação documental planejada.
-
-**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/cca-flow.html)** · [Resumo técnico](portfolio/cca-flow.md) · Código privado
-
-<details>
-<summary>Engenharia / tecnologias</summary>
-
-Django · PostgreSQL · SvelteKit · Docker.
-
-Base BottleCRM; domínio habitacional e isolamento por organização. IA documental ainda planejada.
-
-</details>
-
-<br clear="all">
-
-#### 03 / Oficina Chat
-
-<a href="https://joaovitorjusto.vercel.app/estudos/oficina-chat.html"><img align="right" width="355" src="assets/scenes/oficina-chat.svg" alt="Mensagens em fluxo de triagem contextual"></a>
-
-Triagem contextual, registro de solicitações e encaminhamento humano.
-
-**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/oficina-chat.html)** · [Repositório](https://github.com/Jvezyk/oficina_chat)
-
-<details>
-<summary>Engenharia / tecnologias</summary>
-
-Python · Django · OpenAI · PostgreSQL.
-
-Modelagem de atendimento, interpretação contextual e integração Trello. Agendamento depende de confirmação humana.
-
-</details>
-
-<br clear="all">
+**<sup>03</sup> · [Oficina Chat](https://joaovitorjusto.vercel.app/estudos/oficina-chat.html)**  
+Assistente para triagem contextual de mensagens, registro de atendimentos e integração com Trello. Agendamentos dependem de confirmação humana.  
+*Python · Django · OpenAI · PostgreSQL* — [Repositório](https://github.com/Jvezyk/oficina_chat)
 
 ### Aplicações e experiências digitais
 
-#### 04 / GoStudy
+**<sup>04</sup> · [GoStudy](https://joaovitorjusto.vercel.app/estudos/gostudy.html)**  
+Plataforma acadêmica desenvolvida em equipe. Contribuí com os fóruns, a integração frontend/backend e as preferências de acessibilidade.  
+*React · Django REST Framework · PostgreSQL* — [Repositório da equipe](https://github.com/FGA0138-MDS-Ajax/2026.1-T03-Turing)
 
-<a href="https://joaovitorjusto.vercel.app/estudos/gostudy.html"><img align="left" width="330" src="assets/scenes/gostudy.svg" alt="Preferências de acessibilidade aplicadas à interface"></a>
+**<sup>05</sup> · [Naju Arte](https://joaovitorjusto.vercel.app/estudos/naju-arte.html)**  
+E-commerce full-stack com catálogo, administração, pagamentos, logística e infraestrutura de publicação.  
+*Next.js · Django · PostgreSQL* — [Resumo técnico](portfolio/naju-arte.md) · [Loja](https://najuarte.com.br) · Código privado
 
-Preferências de acessibilidade, fóruns e integração com API, em equipe.
-
-**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/gostudy.html)** · [Repositório da equipe](https://github.com/FGA0138-MDS-Ajax/2026.1-T03-Turing)
-
-<details>
-<summary>Engenharia / tecnologias</summary>
-
-React · Django REST Framework · PostgreSQL.
-
-Minha atuação: acessibilidade, fóruns, integração frontend/backend.
-
-</details>
-
-<br clear="all">
-
-#### 05 / Naju Arte
-
-<a href="https://joaovitorjusto.vercel.app/estudos/naju-arte.html"><img align="right" width="350" src="assets/scenes/naju-arte.svg" alt="Fluxo de catálogo, pedido e pagamento"></a>
-
-Loja, administração, pagamentos, logística e infraestrutura.
-
-**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/naju-arte.html)** · [Resumo técnico](portfolio/naju-arte.md) · Código privado
-
-<details>
-<summary>Engenharia / tecnologias</summary>
-
-Next.js · Django · PostgreSQL.
-
-[Visitar loja](https://najuarte.com.br). Integrações de pagamento e logística; sem publicação de código privado.
-
-</details>
-
-<br clear="all">
-
-#### 06 / VidaXP
-
-<a href="https://joaovitorjusto.vercel.app/estudos/vidaxp.html"><img align="left" width="320" src="assets/scenes/vidaxp.svg" alt="Série temporal de atividades com dados ilustrativos"></a>
-
-Organização acadêmica, orientação a objetos e gráficos de atividades.
-
-**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/vidaxp.html)** · [Repositório](https://github.com/Jvezyk/VidaXp---analytics)
-
-<details>
-<summary>Engenharia / tecnologias</summary>
-
-Python · Flask · SQLite.
-
-Abstração de atividades, tarefas e hábitos, persistência SQLite e visualização diária.
-
-</details>
-
-<br clear="all">
+**<sup>06</sup> · [VidaXP](https://joaovitorjusto.vercel.app/estudos/vidaxp.html)**  
+Aplicação acadêmica de tarefas e hábitos, com modelagem orientada a objetos, persistência e visualização de atividades diárias.  
+*Python · Flask · SQLite* — [Repositório](https://github.com/Jvezyk/VidaXp---analytics)
 
 ### Interfaces experimentais
 
-#### 07 / NEXO
+**<sup>07</sup> · [NEXO](https://joaovitorjusto.vercel.app/estudos/nexo.html)**  
+Assistente conversacional com streaming NDJSON, síntese de voz, núcleo visual e gerenciamento de estados.  
+*React · FastAPI · OpenAI · Piper* — [Repositório](https://github.com/Jvezyk/N.E.X.O)
 
-<a href="https://joaovitorjusto.vercel.app/estudos/nexo.html"><img align="right" width="380" src="assets/scenes/nexo.svg" alt="Núcleo de voz e sinal sonoro conceituais"></a>
+## Ferramentas
 
-Assistente com streaming de texto, síntese de voz e núcleo visual.
+**Frontend**  
+React · TypeScript · JavaScript · Next.js · HTML · CSS
 
-**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/nexo.html)** · [Repositório](https://github.com/Jvezyk/N.E.X.O)
+**Backend e integrações**  
+Python · Django · FastAPI · Flask · REST
 
-<details>
-<summary>Engenharia / tecnologias</summary>
+**Dados e infraestrutura**  
+PostgreSQL · SQLite · MySQL · Docker · Linux
 
-React · FastAPI · OpenAI · Piper.
+**Colaboração e qualidade**  
+Git · GitHub · Testes · Documentação
 
-Streaming NDJSON, síntese Piper e gerenciamento de estados.
+---
 
-</details>
+**[Portfólio](https://joaovitorjusto.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/joaovitorjusto/)
 
-<br clear="all">
-
-## Ferramentas e abordagem
-
-| Área | Ferramentas |
-| --- | --- |
-| Aplicações web | React, TypeScript, JavaScript, Next.js, HTML, CSS |
-| Backend e integrações | Python, Django, FastAPI, Flask, REST |
-| Dados e infraestrutura | PostgreSQL, SQLite, MySQL, Docker, Linux |
-| Colaboração e qualidade | Git, GitHub, testes e documentação |
-
-**[Abrir o portfólio](https://joaovitorjusto.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/joaovitorjusto/)
-
-<sub>Projetos colaborativos têm autoria compartilhada. Os estudos descrevem minha atuação e distinguem funcionalidades existentes de propostas futuras.</sub>
+<sub>Projetos colaborativos têm autoria compartilhada. Os estudos de caso distinguem minha contribuição, funcionalidades existentes e propostas futuras.</sub>
