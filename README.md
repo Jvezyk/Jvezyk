@@ -1,124 +1,214 @@
-<!-- GitHub Profile | João Vitor Justo Gonçalves -->
-<div align="center">
+<!-- JV/ Engineering Archive — local art, no remote banner services -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/identity-dark.svg">
+  <img width="100%" src="assets/identity-light.svg" alt="JV/ — João Vitor · Do desenho ao código · Engenharia de Software, UnB">
+</picture>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:071525,50:115E67,100:0F766E&text=Jo%C3%A3o%20Vitor%20Justo&fontSize=43&fontColor=FFFFFF&fontAlignY=36&desc=Engenharia%20de%20Software%20%E2%80%A2%20Universidade%20de%20Bras%C3%ADlia&descAlignY=57&descSize=16&animation=fadeIn&section=header" alt="João Vitor Justo — Engenharia de Software na UnB" />
+**[Portfólio interativo](https://joaovitorjusto.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/joaovitorjusto/) · [Repositórios](https://github.com/Jvezyk?tab=repositories)
 
-<a href="https://readme-typing-svg.demolab.com/demo/">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1100&color=159E93&center=true&vCenter=true&width=550&lines=Desenvolvimento+de+software;Frontend+%7C+Backend+%7C+APIs+%7C+Automa%C3%A7%C3%A3o;Construindo+solu%C3%A7%C3%B5es+para+problemas+reais" alt="Áreas de interesse: desenvolvimento, backend e automação" />
+## Do desenho ao código
+
+Estudo Engenharia de Software na UnB, depois de uma formação técnica em Design de Móveis. Trabalho com aplicações web, APIs, integração de sistemas e automação com IA. Meu interesse é conectar a concepção de uma solução à sua implementação, com atenção à estrutura, aos testes e à experiência de uso.
+
+## Atlas de projetos
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/atlas-dark.svg">
+  <img width="100%" src="assets/atlas-light.svg" alt="Mapa conceitual dos sete projetos: Micromouse, CCA Flow, Oficina Chat, GoStudy, Naju Arte, VidaXP e NEXO">
+</picture>
+
+Os estudos de caso do portfólio aprofundam arquitetura, decisões técnicas, contribuição e demonstrações conceituais.
+
+### 01 / Micromouse
+
+<a href="https://joaovitorjusto.vercel.app/estudos/micromouse.html">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/micromouse-dark.svg">
+  <img width="100%" src="assets/projects/micromouse-light.svg" alt="Micromouse — Robótica / telemetria">
+</picture>
 </a>
 
-<p>
-<a href="https://www.linkedin.com/in/joaovitorjusto"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:joaovitorjusto3@gmail.com"><img src="https://img.shields.io/badge/Email-263449?style=for-the-badge&logo=gmail&logoColor=white" alt="Contato por email" /></a>
-<a href="portfolio/README.md"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0D9488?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio" /></a>
-</p>
-</div>
+Interface e integração da telemetria de um robô móvel, em equipe.
 
-## Olá, seja bem-vindo!
-
-Sou estudante do **6º semestre de Engenharia de Software na UnB**. Gosto de transformar necessidades reais em aplicações úteis, explorando **frontend, backend, integração de sistemas, bancos de dados e automação**.
-
-Aqui você encontra tanto projetos pessoais quanto trabalhos feitos em equipe. Valorizo código organizado, documentação, testes e colaboração.
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=30&color=0:0C4A6E,100:0D9488&text=PROJETOS%20EM%20DESTAQUE&fontColor=FFFFFF&fontSize=14" width="100%" alt="Projetos em destaque" />
-</div>
-
-## Oficina Chat · Atendimento inteligente
-> **Backend e automação** — Protótipo de triagem para oficina automotiva. Organiza solicitações, reúne informações sobre veículos e explora o apoio de IA no atendimento, com encaminhamento humano.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**[Conhecer o projeto](https://github.com/Jvezyk/oficina_chat)**
-
-## Naju Arte · E-commerce
-> **Aplicação web** — Plataforma de produtos artesanais em desenvolvimento, com catálogo, pedidos e integração com serviços de pagamento.
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**[Explorar o estudo de caso](portfolio/naju-arte.md)** · `Código privado`
-
-## CCA Flow · Gestão e automação de processos habitacionais
-> **SaaS** — Plataforma de gestão operacional e automação — Sistema em desenvolvimento voltado aos correspondentes bancários, com o objetivo de centralizar informações de clientes, organizar e acompanhar processos de financiamento habitacional e otimizar atividades operacionais.
-
-O projeto busca reduzir tarefas manuais e repetitivas, facilitar o acompanhamento das etapas de cada processo e incorporar, futuramente, recursos de inteligência artificial para auxiliar na análise de informações, no preenchimento de cadastros e na automação de fluxos de trabalho.
-
-Desenvolvido a partir do BottleCRM, uma solução open-source, com adaptações planejadas para as necessidades específicas do mercado de correspondência bancária.
-
-Python Django PostgreSQL Docker APIs REST Automação
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**[Explorar o estudo de caso](portfolio/cca-flow.md)** · `Código privado`
-
-## N.E.X.O. · Assistente com IA e voz
-> **Integração de sistemas** — Protótipo interativo com interface web, API, processamento de respostas e síntese de voz.
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**[Conhecer o projeto](https://github.com/Jvezyk/N.E.X.O)**
-
-<br/>
-
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=30&color=0:0C4A6E,100:0D9488&text=PROJETOS%20EM%20EQUIPE&fontColor=FFFFFF&fontSize=14" width="100%" alt="Projetos em equipe" />
-</div>
-
-
-## GoStudy · Plataforma acadêmica
-> **Desenvolvimento colaborativo** — Sistema de gestão e compartilhamento de conteúdos para estudantes e professores, desenvolvido com colegas. Participei de atividades de implementação, testes automatizados e documentação técnica.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![MkDocs](https://img.shields.io/badge/MkDocs-526CFE?style=flat-square&logo=materialformkdocs&logoColor=white)
-
-**[Ver repositório da equipe](https://github.com/FGA0138-MDS-Ajax/2026.1-T03-Turing)**
-
-## Micromouse · Projeto Integrador 1
-> **Robótica e telemetria** — Projeto interdisciplinar em equipe. Atuei no software para visualização de dados do robô, integração com backend e testes de funcionalidades.
-
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-**[Ver repositório da equipe](https://github.com/fcte-pi1/2026.2_PI1_Grupo2_Diogo)**
-
-<sub>Os projetos acadêmicos foram desenvolvidos com outros estudantes. As descrições apresentam minha participação, sem atribuir a mim o trabalho de toda a equipe.</sub>
-
-<br/>
-
-<div align="center">
-  <a href="portfolio/README.md"><img src="https://img.shields.io/badge/VER%20PORTF%C3%93LIO%20COMPLETO-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Ver portfólio técnico completo" /></a>
-</div>
-
-<br/>
-
-## Tecnologias que utilizo
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,c,react,nextjs,html,css&theme=dark" alt="Linguagens e frontend" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=django,flask,fastapi,postgres,mysql,docker,git,github,linux&theme=dark" alt="Backend, dados e ferramentas" />
-</div>
-
-<br/>
+**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/micromouse.html)** · [Repositório da equipe](https://github.com/fcte-pi1/2026.2_PI1_Grupo2_Diogo)
 
 <details>
-<summary><strong>🧭 Um pouco sobre meu processo de desenvolvimento</strong></summary>
+<summary>Engenharia / tecnologias</summary>
 
-- **Planejamento:** entendimento do problema, requisitos e divisão de tarefas.
-- **Construção:** APIs, aplicações web, modelagem de dados e integrações.
-- **Qualidade:** testes, documentação e revisão contínua.
-- **Colaboração:** Git, branches por funcionalidade, issues e pull requests.
+ESP32 · FastAPI · PostgreSQL · React.
+
+Minha atuação: interface de telemetria, backend e integração com firmware.
 
 </details>
 
-<sub>Naju Arte e CCA Flow possuem estudos de caso públicos, mas repositórios de código privados. O CCA Flow deriva do software livre BottleCRM, com contribuições próprias identificadas separadamente. Os projetos estão em diferentes estágios de desenvolvimento.</sub>
+### 02 / CCA Flow
 
-<br/>
+<a href="https://joaovitorjusto.vercel.app/estudos/cca-flow.html">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/cca-flow-dark.svg">
+  <img width="100%" src="assets/projects/cca-flow-light.svg" alt="CCA Flow — Arquitetura / SaaS">
+</picture>
+</a>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:0F766E,100:071525" width="100%" alt="Rodapé em ondas" />
-  <strong>Vamos conversar sobre tecnologia?</strong>
-  <p>Aberto a oportunidades de estágio e projetos colaborativos.</p>
-  <a href="mailto:joaovitorjusto3@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/joaovitorjusto">LinkedIn</a> ·
-  <a href="https://github.com/Jvezyk?tab=repositories">Repositórios</a>
-</div>
+Domínio habitacional, serviços transacionais e isolamento multi-tenant; automação documental planejada.
+
+**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/cca-flow.html)** · [Resumo técnico](portfolio/cca-flow.md) · Código privado
+
+<details>
+<summary>Engenharia / tecnologias</summary>
+
+Django · PostgreSQL · SvelteKit · Docker.
+
+Base BottleCRM; domínio habitacional e isolamento por organização. IA documental ainda planejada.
+
+</details>
+
+### 03 / Oficina Chat
+
+<a href="https://joaovitorjusto.vercel.app/estudos/oficina-chat.html">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/oficina-chat-dark.svg">
+  <img width="100%" src="assets/projects/oficina-chat-light.svg" alt="Oficina Chat — Automação / IA">
+</picture>
+</a>
+
+Triagem contextual, registro de solicitações e encaminhamento humano.
+
+**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/oficina-chat.html)** · [Repositório](https://github.com/Jvezyk/oficina_chat)
+
+<details>
+<summary>Engenharia / tecnologias</summary>
+
+Python · Django · OpenAI · PostgreSQL.
+
+Modelagem de atendimento, interpretação contextual e integração Trello. Agendamento depende de confirmação humana.
+
+</details>
+
+### 04 / GoStudy
+
+<a href="https://joaovitorjusto.vercel.app/estudos/gostudy.html">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/gostudy-dark.svg">
+  <img width="100%" src="assets/projects/gostudy-light.svg" alt="GoStudy — Educação / acessibilidade">
+</picture>
+</a>
+
+Preferências de acessibilidade, fóruns e integração com API, em equipe.
+
+**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/gostudy.html)** · [Repositório da equipe](https://github.com/FGA0138-MDS-Ajax/2026.1-T03-Turing)
+
+<details>
+<summary>Engenharia / tecnologias</summary>
+
+React · Django REST Framework · PostgreSQL.
+
+Minha atuação: acessibilidade, fóruns, integração frontend/backend.
+
+</details>
+
+### 05 / Naju Arte
+
+<a href="https://joaovitorjusto.vercel.app/estudos/naju-arte.html">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/naju-arte-dark.svg">
+  <img width="100%" src="assets/projects/naju-arte-light.svg" alt="Naju Arte — Comércio / Full-stack">
+</picture>
+</a>
+
+Loja, administração, pagamentos, logística e infraestrutura.
+
+**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/naju-arte.html)** · [Resumo técnico](portfolio/naju-arte.md) · Código privado
+
+<details>
+<summary>Engenharia / tecnologias</summary>
+
+Next.js · Django · PostgreSQL.
+
+[Visitar loja](https://najuarte.com.br). Integrações de pagamento e logística; sem publicação de código privado.
+
+</details>
+
+### 06 / VidaXP
+
+<a href="https://joaovitorjusto.vercel.app/estudos/vidaxp.html">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/vidaxp-dark.svg">
+  <img width="100%" src="assets/projects/vidaxp-light.svg" alt="VidaXP — Modelagem / dados">
+</picture>
+</a>
+
+Organização acadêmica, orientação a objetos e gráficos de atividades.
+
+**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/vidaxp.html)** · [Repositório](https://github.com/Jvezyk/VidaXp---analytics)
+
+<details>
+<summary>Engenharia / tecnologias</summary>
+
+Python · Flask · SQLite.
+
+Abstração de atividades, tarefas e hábitos, persistência SQLite e visualização diária.
+
+</details>
+
+### 07 / NEXO
+
+<a href="https://joaovitorjusto.vercel.app/estudos/nexo.html">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/nexo-dark.svg">
+  <img width="100%" src="assets/projects/nexo-light.svg" alt="NEXO — IA / interface de voz">
+</picture>
+</a>
+
+Assistente com streaming de texto, síntese de voz e núcleo visual.
+
+**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/nexo.html)** · [Repositório](https://github.com/Jvezyk/N.E.X.O)
+
+<details>
+<summary>Engenharia / tecnologias</summary>
+
+React · FastAPI · OpenAI · Piper.
+
+Streaming NDJSON, síntese Piper e gerenciamento de estados.
+
+</details>
+
+## Engineering log
+
+Registro dos commits públicos recentes nos projetos selecionados. Não inclui código, histórico ou dados dos repositórios privados.
+
+<!-- ENGINEERING_LOG:START -->
+<sub>Última coleta: 2026-11-28 UTC · commits públicos de autoria identificada, sem merges.</sub>
+
+- **Oficina Chat** · docs: documenta proposta, fluxo e limites do Oficina Chat · [834d2e3](https://github.com/Jvezyk/oficina_chat/commit/834d2e3ff3b1fed257deb46dde8cbc7e8e5c1581) · 2026-11-11
+- **NEXO** · fix: correções · [6dea921](https://github.com/Jvezyk/N.E.X.O/commit/6dea9219500e8b4e7d48d63e5e8e688e8a4f3521) · 2026-11-10
+- **NEXO** · fix :correçao do gitgnore · [856ef3a](https://github.com/Jvezyk/N.E.X.O/commit/856ef3ac20353cb2257059eccc6cef5b3aaf91cd) · 2026-11-07
+- **NEXO** · fix: ajuste na velocidade da orbita · [ce86dbb](https://github.com/Jvezyk/N.E.X.O/commit/ce86dbbdc4720434feca2b1d8282667f70a947c1) · 2026-11-07
+- **NEXO** · criaçao do NEXO · [7e5dbaa](https://github.com/Jvezyk/N.E.X.O/commit/7e5dbaae5bb02c1276ac745d6aafdc80bcd88b43) · 2026-11-07
+- **Micromouse** · feat: garante atualização contínua da telemetria · [6d7e17d](https://github.com/fcte-pi1/2026.2_PI1_Grupo2_Diogo/commit/6d7e17d5cf5c33934094f9ca4e37ca17e5617328) · 2026-10-14
+<!-- ENGINEERING_LOG:END -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img width="100%" src="assets/activity-light.svg" alt="Atividade observada em cinco repositórios públicos nas últimas doze janelas de sete dias; consulte a descrição da metodologia">
+</picture>
+
+<details>
+<summary>Como os dados são gerados</summary>
+
+Coleta da API REST do GitHub, limitada a até 100 commits por repositório no ramo padrão, com autor associado à conta Jvezyk e sem commits de merge. A visualização resume 84 dias, em 12 janelas de sete dias. Não é o gráfico oficial de contribuições e não representa todo o trabalho realizado. O último snapshot permanece disponível se o workflow falhar. [Método e manutenção](docs/ARCHIVE.md).
+
+</details>
+
+## Ferramentas e abordagem
+
+| Área | Ferramentas |
+| --- | --- |
+| Aplicações web | React, TypeScript, JavaScript, Next.js, HTML, CSS |
+| Backend e integrações | Python, Django, FastAPI, Flask, REST |
+| Dados e infraestrutura | PostgreSQL, SQLite, MySQL, Docker, Linux |
+| Colaboração e qualidade | Git, GitHub, testes e documentação |
+
+**[Abrir o portfólio](https://joaovitorjusto.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/joaovitorjusto/)
+
+<sub>Projetos colaborativos têm autoria compartilhada. Os estudos descrevem minha atuação e distinguem funcionalidades existentes de propostas futuras.</sub>
