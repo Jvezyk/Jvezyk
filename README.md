@@ -24,6 +24,17 @@ Os estudos de caso aprofundam arquitetura, decisões técnicas, contribuição e
 
 Interface e integração da telemetria de um robô móvel, em equipe.
 
+**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/micromouse.html)** · [Repositório da equipe](https://github.com/fcte-pi1/2026.2_PI1_Grupo2_Diogo)
+
+<details>
+<summary>Engenharia / tecnologias</summary>
+
+ESP32 · FastAPI · PostgreSQL · React.
+
+Minha atuação: interface de telemetria, backend e integração com firmware.
+
+</details>
+
 <br clear="all">
 
 #### 02 / CCA Flow
@@ -32,6 +43,17 @@ Interface e integração da telemetria de um robô móvel, em equipe.
 
 Domínio habitacional, serviços transacionais e isolamento multi-tenant; automação documental planejada.
 
+**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/cca-flow.html)** · [Resumo técnico](portfolio/cca-flow.md) · Código privado
+
+<details>
+<summary>Engenharia / tecnologias</summary>
+
+Django · PostgreSQL · SvelteKit · Docker.
+
+Base BottleCRM; domínio habitacional e isolamento por organização. IA documental ainda planejada.
+
+</details>
+
 <br clear="all">
 
 #### 03 / Oficina Chat
@@ -39,6 +61,17 @@ Domínio habitacional, serviços transacionais e isolamento multi-tenant; automa
 <a href="https://joaovitorjusto.vercel.app/estudos/oficina-chat.html"><img align="right" width="295" src="assets/living/oficina-chat.svg" alt="Mensagens em fluxo de triagem contextual"></a>
 
 Triagem contextual, registro de solicitações e encaminhamento humano.
+
+**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/oficina-chat.html)** · [Repositório](https://github.com/Jvezyk/oficina_chat)
+
+<details>
+<summary>Engenharia / tecnologias</summary>
+
+Python · Django · OpenAI · PostgreSQL.
+
+Modelagem de atendimento, interpretação contextual e integração Trello. Agendamento depende de confirmação humana.
+
+</details>
 
 <br clear="all">
 
@@ -50,6 +83,17 @@ Triagem contextual, registro de solicitações e encaminhamento humano.
 
 Preferências de acessibilidade, fóruns e integração com API, em equipe.
 
+**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/gostudy.html)** · [Repositório da equipe](https://github.com/FGA0138-MDS-Ajax/2026.1-T03-Turing)
+
+<details>
+<summary>Engenharia / tecnologias</summary>
+
+React · Django REST Framework · PostgreSQL.
+
+Minha atuação: acessibilidade, fóruns, integração frontend/backend.
+
+</details>
+
 <br clear="all">
 
 #### 05 / Naju Arte
@@ -58,6 +102,17 @@ Preferências de acessibilidade, fóruns e integração com API, em equipe.
 
 Loja, administração, pagamentos, logística e infraestrutura.
 
+**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/naju-arte.html)** · [Resumo técnico](portfolio/naju-arte.md) · Código privado
+
+<details>
+<summary>Engenharia / tecnologias</summary>
+
+Next.js · Django · PostgreSQL.
+
+[Visitar loja](https://najuarte.com.br). Integrações de pagamento e logística; sem publicação de código privado.
+
+</details>
+
 <br clear="all">
 
 #### 06 / VidaXP
@@ -65,6 +120,17 @@ Loja, administração, pagamentos, logística e infraestrutura.
 <a href="https://joaovitorjusto.vercel.app/estudos/vidaxp.html"><img align="left" width="260" src="assets/living/vidaxp.svg" alt="Série temporal de atividades com dados ilustrativos"></a>
 
 Organização acadêmica, orientação a objetos e gráficos de atividades.
+
+**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/vidaxp.html)** · [Repositório](https://github.com/Jvezyk/VidaXp---analytics)
+
+<details>
+<summary>Engenharia / tecnologias</summary>
+
+Python · Flask · SQLite.
+
+Abstração de atividades, tarefas e hábitos, persistência SQLite e visualização diária.
+
+</details>
 
 <br clear="all">
 
@@ -75,6 +141,17 @@ Organização acadêmica, orientação a objetos e gráficos de atividades.
 <a href="https://joaovitorjusto.vercel.app/estudos/nexo.html"><img align="right" width="350" src="assets/living/nexo.svg" alt="Núcleo de voz e sinal sonoro conceituais"></a>
 
 Assistente com streaming de texto, síntese de voz e núcleo visual.
+
+**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/nexo.html)** · [Repositório](https://github.com/Jvezyk/N.E.X.O)
+
+<details>
+<summary>Engenharia / tecnologias</summary>
+
+React · FastAPI · OpenAI · Piper.
+
+Streaming NDJSON, síntese Piper e gerenciamento de estados.
+
+</details>
 
 <br clear="all">
 
