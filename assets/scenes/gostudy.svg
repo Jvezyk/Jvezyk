@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="248" viewBox="0 0 440 248" role="img"><title>Livro digital com páginas animadas e símbolo de acessibilidade</title><defs>
+<radialGradient id="shadow"><stop stop-color="#142c4b" stop-opacity=".28"/><stop offset="1" stop-color="#142c4b" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo"><stop stop-color="#5caaff" stop-opacity=".24"/><stop offset="1" stop-color="#5caaff" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="var(--light)"/><stop offset=".55" stop-color="var(--face)"/><stop offset="1" stop-color="var(--side)"/></linearGradient>
+<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a2d7ff"/><stop offset=".4" stop-color="#398ce6"/><stop offset="1" stop-color="#164578"/></linearGradient>
+<radialGradient id="orb"><stop stop-color="#e5f5ff"/><stop offset=".19" stop-color="#70baff"/><stop offset=".66" stop-color="#214c8c"/><stop offset="1" stop-color="#101c37"/></radialGradient>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V5" stroke="var(--ink)" stroke-width=".65" opacity=".5"/></pattern>
+<pattern id="dot" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="var(--ink)" opacity=".55"/></pattern>
+</defs><style>
+svg{--ink:#253c4d;--face:#e4e9e8;--side:#8499a4;--light:#bac9cf;--soft:#879aa5;--paper:#f7f7f2;color-scheme:light dark}
+@media(prefers-color-scheme:dark){svg{--ink:#b4c9d8;--face:#293d50;--side:#132839;--light:#456179;--soft:#718d9f;--paper:#364f62}}
+.edge{stroke:var(--ink);stroke-width:.9;stroke-linejoin:round}
+.detail{stroke:var(--ink);stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.label{font:9px ui-monospace,Consolas,monospace;letter-spacing:1px;fill:var(--ink)}
+.float{animation:float 4.6s ease-in-out infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+.trace{stroke-dasharray:4 6;animation:trace 2s linear infinite}
+.rot{animation:spin 20s linear infinite;transform-origin:0px 0px}
+.rev{animation:spin 27s linear infinite reverse;transform-origin:0px 0px}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes pulse{0%,100%{opacity:.42}50%{opacity:1}}
+@keyframes trace{to{stroke-dashoffset:-40}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.moving{display:none}.fallback{display:inline!important}}
+</style><style>.turn-wrap{opacity:0;animation:turn 6.8s ease-in-out infinite;transform-box:view-box;transform-origin:220px 65px}@keyframes turn{0%,48%,100%{opacity:0;transform:scaleX(1)}54%{opacity:1;transform:scaleX(1)}68%{opacity:1;transform:scaleX(-1)}76%{opacity:0;transform:scaleX(-1)}}@media(prefers-reduced-motion:reduce){.turn-wrap{display:none}}</style><ellipse cx="220" cy="196" rx="175" ry="34" fill="url(#shadow)" /><path d="M220 75Q157 38 61 61L53 175Q146 153 220 203Q294 153 387 175L379 61Q283 38 220 75Z" fill="var(--side)" class="edge"/><path d="M220 69Q155 32 64 54L58 164Q149 148 220 193Q291 148 382 164L376 54Q285 32 220 69Z" fill="var(--light)" class="edge"/><path d="M220 65Q150 23 72 49L66 155Q151 138 220 185Z" fill="var(--paper)" class="edge"/><path d="M220 65Q290 23 368 49L374 155Q289 138 220 185Z" fill="var(--paper)" class="edge"/><path d="M220 65V185" fill="none" stroke="#2878db" stroke-width="1.6"/><path d="M85 75Q146 60 202 91" fill="none" stroke="var(--ink)" opacity=".52" stroke-width="1.7" stroke-linecap="round"/><path d="M85 89Q146 74 202 105" fill="none" stroke="var(--ink)" opacity=".52" stroke-width="1.7" stroke-linecap="round"/><path d="M85 103Q146 88 202 119" fill="none" stroke="var(--ink)" opacity=".52" stroke-width="1.7" stroke-linecap="round"/><path d="M85 117Q146 102 202 133" fill="none" stroke="var(--ink)" opacity=".52" stroke-width="1.7" stroke-linecap="round"/><path d="M85 131Q146 116 202 147" fill="none" stroke="var(--ink)" opacity=".52" stroke-width="1.7" stroke-linecap="round"/><path d="M239 86Q289 62 352 67V115Q289 106 239 133Z" fill="url(#blue)" class="edge"/><path d="M249 110L272 89 288 101 311 78 342 108" fill="none" stroke="#d4ebff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M241 147Q292 125 354 133M242 158Q292 138 354 145" fill="none" stroke="var(--ink)" opacity=".55" stroke-width="1.6" stroke-linecap="round"/><g transform="translate(220 65)" class="turn-wrap"><path d="M0 0Q65 -32 148 -17L148 95Q70 80 0 120Z" fill="var(--paper)" class="edge"/><path d="M15 18Q68 -6 132 2M15 30Q68 6 132 14M15 42Q68 18 132 26" fill="none" stroke="#2878db" opacity=".65" stroke-width="1.6"/></g><g class="float" style="animation-delay:-1s"><g transform="translate(220 30)"><path d="M-25 -17H25V17H-25Z" fill="var(--face)" class="edge"/><text x="0" y="7" text-anchor="middle" font-family="Georgia,serif" font-size="25" font-weight="bold" fill="#2878db">Aa</text></g></g></svg>
