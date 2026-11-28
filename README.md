@@ -1,7 +1,7 @@
-<!-- JV/ Engineering Archive — local art, no remote banner services -->
+<!-- JV/ Engineering Archive — transparent ASCII atmosphere, local animated SVG -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/identity-dark.svg">
-  <img width="100%" src="assets/identity-light.svg" alt="JV/ — João Vitor · Do desenho ao código · Engenharia de Software, UnB">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ascii-rain-dark.svg">
+  <img width="100%" src="assets/ascii-rain-light.svg" alt="Chuva de caracteres ASCII">
 </picture>
 
 **[Portfólio interativo](https://joaovitorjusto.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/joaovitorjusto/) · [Repositórios](https://github.com/Jvezyk?tab=repositories)
