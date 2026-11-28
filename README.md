@@ -1,18 +1,14 @@
 <!-- JV/ Engineering Archive — transparent ASCII atmosphere, local animated SVG -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ascii-rain-dark.svg">
-  <img width="100%" src="assets/ascii-rain-light.svg" alt="Chuva de caracteres ASCII">
+  <img width="100%" src="assets/ascii-rain-light.svg" alt="João Vitor">
 </picture>
 
 **[Portfólio interativo](https://joaovitorjusto.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/joaovitorjusto/) · [Repositórios](https://github.com/Jvezyk?tab=repositories)
 
-## Do desenho ao código
-
 Estudo Engenharia de Software na UnB, depois de uma formação técnica em Design de Móveis. Trabalho com aplicações web, APIs, integração de sistemas e automação com IA. Meu interesse é conectar a concepção de uma solução à sua implementação, com atenção à estrutura, aos testes e à experiência de uso.
 
-## Atlas de projetos
-
-<img width="100%" src="assets/living/atlas.svg" alt="Constelação conceitual dos sete projetos, ligados por fluxos animados">
+## Projetos
 
 Os estudos de caso aprofundam arquitetura, decisões técnicas, contribuição e demonstrações conceituais. As ilustrações abaixo são representações dos sistemas, não capturas nem dados ao vivo.
 
@@ -154,33 +150,6 @@ Streaming NDJSON, síntese Piper e gerenciamento de estados.
 </details>
 
 <br clear="all">
-
-## Engineering log
-
-Registro dos commits públicos recentes nos projetos selecionados. Não inclui código, histórico ou dados dos repositórios privados.
-
-<!-- ENGINEERING_LOG:START -->
-<sub>Última coleta: 2026-11-28 UTC · commits públicos de autoria identificada, sem merges.</sub>
-
-- **Oficina Chat** · docs: documenta proposta, fluxo e limites do Oficina Chat · [834d2e3](https://github.com/Jvezyk/oficina_chat/commit/834d2e3ff3b1fed257deb46dde8cbc7e8e5c1581) · 2026-11-11
-- **NEXO** · fix: correções · [6dea921](https://github.com/Jvezyk/N.E.X.O/commit/6dea9219500e8b4e7d48d63e5e8e688e8a4f3521) · 2026-11-10
-- **NEXO** · fix :correçao do gitgnore · [856ef3a](https://github.com/Jvezyk/N.E.X.O/commit/856ef3ac20353cb2257059eccc6cef5b3aaf91cd) · 2026-11-07
-- **NEXO** · fix: ajuste na velocidade da orbita · [ce86dbb](https://github.com/Jvezyk/N.E.X.O/commit/ce86dbbdc4720434feca2b1d8282667f70a947c1) · 2026-11-07
-- **NEXO** · criaçao do NEXO · [7e5dbaa](https://github.com/Jvezyk/N.E.X.O/commit/7e5dbaae5bb02c1276ac745d6aafdc80bcd88b43) · 2026-11-07
-- **Micromouse** · feat: garante atualização contínua da telemetria · [6d7e17d](https://github.com/fcte-pi1/2026.2_PI1_Grupo2_Diogo/commit/6d7e17d5cf5c33934094f9ca4e37ca17e5617328) · 2026-10-14
-<!-- ENGINEERING_LOG:END -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img width="100%" src="assets/activity-light.svg" alt="Atividade observada em cinco repositórios públicos nas últimas doze janelas de sete dias; consulte a descrição da metodologia">
-</picture>
-
-<details>
-<summary>Como os dados são gerados</summary>
-
-Coleta da API REST do GitHub, limitada a até 100 commits por repositório no ramo padrão, com autor associado à conta Jvezyk e sem commits de merge. A visualização resume 84 dias, em 12 janelas de sete dias. Não é o gráfico oficial de contribuições e não representa todo o trabalho realizado. O último snapshot permanece disponível se o workflow falhar. [Método e manutenção](docs/ARCHIVE.md).
-
-</details>
 
 ## Ferramentas e abordagem
 
