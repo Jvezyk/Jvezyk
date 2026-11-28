@@ -4,7 +4,7 @@
   <img width="100%" src="assets/ascii-rain-light.svg" alt="João Vitor">
 </picture>
 
-**[Portfólio interativo](https://joaovitorjusto.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/joaovitorjusto/) · [Repositórios](https://github.com/Jvezyk?tab=repositories)
+**[Portfólio](https://joaovitorjusto.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/joaovitorjusto/) · [Repositórios](https://github.com/Jvezyk?tab=repositories)
 
 Estudo Engenharia de Software na UnB, depois de uma formação técnica em Design de Móveis. Trabalho com aplicações web, APIs, integração de sistemas e automação com IA. Meu interesse é conectar a concepção de uma solução à sua implementação, com atenção à estrutura, aos testes e à experiência de uso.
 
