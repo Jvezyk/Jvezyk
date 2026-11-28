@@ -5,9 +5,11 @@
 </picture>
 
 <p align="center">
-  <a href="https://joaovitorjusto.vercel.app"><img width="440" src="assets/editorial/buttons/portfolio.webp" alt="Portfólio — projetos, estudos e processo"></a><br>
-  <a href="https://www.linkedin.com/in/joaovitorjusto/"><img width="440" src="assets/editorial/buttons/linkedin.webp" alt="LinkedIn — trajetória, experiências e contato"></a><br>
-  <a href="https://github.com/Jvezyk?tab=repositories"><img width="440" src="assets/editorial/buttons/repositorios.webp" alt="Repositórios — código e experimentos"></a>
+  <a href="https://joaovitorjusto.vercel.app"><img width="232" src="assets/editorial/buttons/portfolio-compact.svg" alt="Portfólio"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/joaovitorjusto/"><img width="232" src="assets/editorial/buttons/linkedin-compact.svg" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="https://github.com/Jvezyk?tab=repositories"><img width="232" src="assets/editorial/buttons/repositorios-compact.svg" alt="Repositórios"></a>
 </p>
 
 <img align="right" width="340" src="assets/editorial/mobius.svg" alt="Escultura geométrica animada de uma fita contínua de Möbius">
