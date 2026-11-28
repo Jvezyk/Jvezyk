@@ -12,166 +12,71 @@ Estudo Engenharia de Software na UnB, depois de uma formação técnica em Desig
 
 ## Atlas de projetos
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/atlas-dark.svg">
-  <img width="100%" src="assets/atlas-light.svg" alt="Mapa conceitual dos sete projetos: Micromouse, CCA Flow, Oficina Chat, GoStudy, Naju Arte, VidaXP e NEXO">
-</picture>
+<img width="100%" src="assets/living/atlas.svg" alt="Constelação conceitual dos sete projetos, ligados por fluxos animados">
 
-Os estudos de caso do portfólio aprofundam arquitetura, decisões técnicas, contribuição e demonstrações conceituais.
+Os estudos de caso aprofundam arquitetura, decisões técnicas, contribuição e demonstrações conceituais. As ilustrações abaixo são representações dos sistemas, não capturas nem dados ao vivo.
 
-### 01 / Micromouse
+### Sistemas, automação e infraestrutura
 
-<a href="https://joaovitorjusto.vercel.app/estudos/micromouse.html">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/micromouse-dark.svg">
-  <img width="100%" src="assets/projects/micromouse-light.svg" alt="Micromouse — Robótica / telemetria">
-</picture>
-</a>
+#### 01 / Micromouse
+
+<a href="https://joaovitorjusto.vercel.app/estudos/micromouse.html"><img align="right" width="340" src="assets/living/micromouse.svg" alt="Labirinto e fluxo de telemetria ilustrativos"></a>
 
 Interface e integração da telemetria de um robô móvel, em equipe.
 
-**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/micromouse.html)** · [Repositório da equipe](https://github.com/fcte-pi1/2026.2_PI1_Grupo2_Diogo)
+<br clear="all">
 
-<details>
-<summary>Engenharia / tecnologias</summary>
+#### 02 / CCA Flow
 
-ESP32 · FastAPI · PostgreSQL · React.
-
-Minha atuação: interface de telemetria, backend e integração com firmware.
-
-</details>
-
-### 02 / CCA Flow
-
-<a href="https://joaovitorjusto.vercel.app/estudos/cca-flow.html">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/cca-flow-dark.svg">
-  <img width="100%" src="assets/projects/cca-flow-light.svg" alt="CCA Flow — Arquitetura / SaaS">
-</picture>
-</a>
+<a href="https://joaovitorjusto.vercel.app/estudos/cca-flow.html"><img align="left" width="295" src="assets/living/cca-flow.svg" alt="Isolamento entre organizações e fluxo de processos"></a>
 
 Domínio habitacional, serviços transacionais e isolamento multi-tenant; automação documental planejada.
 
-**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/cca-flow.html)** · [Resumo técnico](portfolio/cca-flow.md) · Código privado
+<br clear="all">
 
-<details>
-<summary>Engenharia / tecnologias</summary>
+#### 03 / Oficina Chat
 
-Django · PostgreSQL · SvelteKit · Docker.
-
-Base BottleCRM; domínio habitacional e isolamento por organização. IA documental ainda planejada.
-
-</details>
-
-### 03 / Oficina Chat
-
-<a href="https://joaovitorjusto.vercel.app/estudos/oficina-chat.html">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/oficina-chat-dark.svg">
-  <img width="100%" src="assets/projects/oficina-chat-light.svg" alt="Oficina Chat — Automação / IA">
-</picture>
-</a>
+<a href="https://joaovitorjusto.vercel.app/estudos/oficina-chat.html"><img align="right" width="295" src="assets/living/oficina-chat.svg" alt="Mensagens em fluxo de triagem contextual"></a>
 
 Triagem contextual, registro de solicitações e encaminhamento humano.
 
-**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/oficina-chat.html)** · [Repositório](https://github.com/Jvezyk/oficina_chat)
+<br clear="all">
 
-<details>
-<summary>Engenharia / tecnologias</summary>
+### Aplicações e experiências digitais
 
-Python · Django · OpenAI · PostgreSQL.
+#### 04 / GoStudy
 
-Modelagem de atendimento, interpretação contextual e integração Trello. Agendamento depende de confirmação humana.
-
-</details>
-
-### 04 / GoStudy
-
-<a href="https://joaovitorjusto.vercel.app/estudos/gostudy.html">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/gostudy-dark.svg">
-  <img width="100%" src="assets/projects/gostudy-light.svg" alt="GoStudy — Educação / acessibilidade">
-</picture>
-</a>
+<a href="https://joaovitorjusto.vercel.app/estudos/gostudy.html"><img align="left" width="265" src="assets/living/gostudy.svg" alt="Preferências de acessibilidade aplicadas à interface"></a>
 
 Preferências de acessibilidade, fóruns e integração com API, em equipe.
 
-**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/gostudy.html)** · [Repositório da equipe](https://github.com/FGA0138-MDS-Ajax/2026.1-T03-Turing)
+<br clear="all">
 
-<details>
-<summary>Engenharia / tecnologias</summary>
+#### 05 / Naju Arte
 
-React · Django REST Framework · PostgreSQL.
-
-Minha atuação: acessibilidade, fóruns, integração frontend/backend.
-
-</details>
-
-### 05 / Naju Arte
-
-<a href="https://joaovitorjusto.vercel.app/estudos/naju-arte.html">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/naju-arte-dark.svg">
-  <img width="100%" src="assets/projects/naju-arte-light.svg" alt="Naju Arte — Comércio / Full-stack">
-</picture>
-</a>
+<a href="https://joaovitorjusto.vercel.app/estudos/naju-arte.html"><img align="right" width="290" src="assets/living/naju-arte.svg" alt="Fluxo de catálogo, pedido e pagamento"></a>
 
 Loja, administração, pagamentos, logística e infraestrutura.
 
-**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/naju-arte.html)** · [Resumo técnico](portfolio/naju-arte.md) · Código privado
+<br clear="all">
 
-<details>
-<summary>Engenharia / tecnologias</summary>
+#### 06 / VidaXP
 
-Next.js · Django · PostgreSQL.
-
-[Visitar loja](https://najuarte.com.br). Integrações de pagamento e logística; sem publicação de código privado.
-
-</details>
-
-### 06 / VidaXP
-
-<a href="https://joaovitorjusto.vercel.app/estudos/vidaxp.html">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/vidaxp-dark.svg">
-  <img width="100%" src="assets/projects/vidaxp-light.svg" alt="VidaXP — Modelagem / dados">
-</picture>
-</a>
+<a href="https://joaovitorjusto.vercel.app/estudos/vidaxp.html"><img align="left" width="260" src="assets/living/vidaxp.svg" alt="Série temporal de atividades com dados ilustrativos"></a>
 
 Organização acadêmica, orientação a objetos e gráficos de atividades.
 
-**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/vidaxp.html)** · [Repositório](https://github.com/Jvezyk/VidaXp---analytics)
+<br clear="all">
 
-<details>
-<summary>Engenharia / tecnologias</summary>
+### Interfaces experimentais
 
-Python · Flask · SQLite.
+#### 07 / NEXO
 
-Abstração de atividades, tarefas e hábitos, persistência SQLite e visualização diária.
-
-</details>
-
-### 07 / NEXO
-
-<a href="https://joaovitorjusto.vercel.app/estudos/nexo.html">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/nexo-dark.svg">
-  <img width="100%" src="assets/projects/nexo-light.svg" alt="NEXO — IA / interface de voz">
-</picture>
-</a>
+<a href="https://joaovitorjusto.vercel.app/estudos/nexo.html"><img align="right" width="350" src="assets/living/nexo.svg" alt="Núcleo de voz e sinal sonoro conceituais"></a>
 
 Assistente com streaming de texto, síntese de voz e núcleo visual.
 
-**[Estudo de caso](https://joaovitorjusto.vercel.app/estudos/nexo.html)** · [Repositório](https://github.com/Jvezyk/N.E.X.O)
-
-<details>
-<summary>Engenharia / tecnologias</summary>
-
-React · FastAPI · OpenAI · Piper.
-
-Streaming NDJSON, síntese Piper e gerenciamento de estados.
-
-</details>
+<br clear="all">
 
 ## Engineering log
 
