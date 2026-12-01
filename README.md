@@ -16,42 +16,6 @@ No portfólio, apresento os projetos com mais detalhes sobre a implementação e
 
 <br clear="all">
 
-## Projetos
-
-### Sistemas e automação
-
-**<sup>01</sup> · [Micromouse](https://joaovitorjusto.vercel.app/estudos/micromouse.html)**  
-Robô autônomo desenvolvido em equipe. Trabalhei na interface de telemetria, no backend e na integração com o firmware.  
-*ESP32 · FastAPI · PostgreSQL · React* — [Repositório da equipe](https://github.com/fcte-pi1/2026.2_PI1_Grupo2_Diogo)
-
-**<sup>02</sup> · [CCA Flow](https://joaovitorjusto.vercel.app/estudos/cca-flow.html)**  
-CRM para correspondentes bancários, baseado no BottleCRM, com processos de financiamento habitacional, serviços transacionais e isolamento por organização (RLS). Automação documental por IA planejada.  
-*Django · PostgreSQL · SvelteKit · Docker* — [Resumo técnico](portfolio/cca-flow.md) · Código privado
-
-**<sup>03</sup> · [Oficina Chat](https://joaovitorjusto.vercel.app/estudos/oficina-chat.html)**  
-Assistente para triagem contextual de mensagens, registro de atendimentos e integração com Trello. Agendamentos dependem de confirmação humana.  
-*Python · Django · OpenAI · PostgreSQL* — [Repositório](https://github.com/Jvezyk/oficina_chat)
-
-### Aplicações e experiências digitais
-
-**<sup>04</sup> · [GoStudy](https://joaovitorjusto.vercel.app/estudos/gostudy.html)**  
-Plataforma acadêmica desenvolvida em equipe. Contribuí com os fóruns, a integração frontend/backend e as preferências de acessibilidade.  
-*React · Django REST Framework · PostgreSQL* — [Repositório da equipe](https://github.com/FGA0138-MDS-Ajax/2026.1-T03-Turing)
-
-**<sup>05</sup> · [Naju Arte](https://joaovitorjusto.vercel.app/estudos/naju-arte.html)**  
-E-commerce full-stack com catálogo, administração, pagamentos, logística e infraestrutura de publicação.  
-*Next.js · Django · PostgreSQL* — [Resumo técnico](portfolio/naju-arte.md) · [Loja](https://najuarte.com.br) · Código privado
-
-**<sup>06</sup> · [VidaXP](https://joaovitorjusto.vercel.app/estudos/vidaxp.html)**  
-Aplicação acadêmica de tarefas e hábitos, com modelagem orientada a objetos, persistência e visualização de atividades diárias.  
-*Python · Flask · SQLite* — [Repositório](https://github.com/Jvezyk/VidaXp---analytics)
-
-### Interfaces experimentais
-
-**<sup>07</sup> · [NEXO](https://joaovitorjusto.vercel.app/estudos/nexo.html)**  
-Assistente conversacional com streaming NDJSON, síntese de voz, núcleo visual e gerenciamento de estados.  
-*React · FastAPI · OpenAI · Piper* — [Repositório](https://github.com/Jvezyk/N.E.X.O)
-
 ## Ferramentas
 
 **Frontend**  
