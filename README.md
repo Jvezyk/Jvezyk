@@ -37,8 +37,6 @@ Git · GitHub · Testes · Documentação
   &nbsp;
   <a href="https://www.linkedin.com/in/joaovitorjusto/"><img width="188" src="assets/editorial/buttons/linkedin-compact.svg" alt="LinkedIn"></a>
   &nbsp;
-  <a href="https://github.com/Jvezyk?tab=repositories"><img width="188" src="assets/editorial/buttons/repositorios-compact.svg" alt="Repositórios"></a>
-  &nbsp;
   <a href="mailto:joaovitorjusto3@gmail.com"><img width="188" src="assets/editorial/buttons/email-compact.svg" alt="E-mail"></a>
 </p>
 
